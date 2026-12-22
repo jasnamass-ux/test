@@ -1,1 +1,13 @@
-test file
+START
+    INPUT n
+    r ← 1
+    i ← 2
+    WHILE i ≤ n DO
+        m ← r
+        WHILE r MOD i ≠ 0 DO
+            r ← r + m
+        END WHILE
+        i ← i + 1
+    END WHILE
+    OUTPUT r
+END
